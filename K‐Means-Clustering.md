@@ -17,7 +17,7 @@ python
 Copy code
 # Sample code for K-Means clustering
 # Insert code example here
-References:
+
 
 MacQueen, J. (1967). "Some methods for classification and analysis of multivariate observations". Proceedings of the Fifth Berkeley Symposium on Mathematical Statistics and Probability, 1:281–297.
 
