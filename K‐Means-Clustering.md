@@ -12,7 +12,6 @@ Repeat steps 2 and 3 until the centroids converge or a maximum number of iterati
 Usage:
 K-Means clustering is widely used for various applications, such as image segmentation, customer segmentation, anomaly detection, and data compression.
 
-Example Code:
 
 python
 Copy code
@@ -24,5 +23,3 @@ MacQueen, J. (1967). "Some methods for classification and analysis of multivaria
 
 Lloyd, S. (1982). "Least squares quantization in PCM". IEEE Transactions on Information Theory, 28(2):129–137.
 
-Support Vector Machine (SVM)
-Title: Support Vector Machine (SVM)
